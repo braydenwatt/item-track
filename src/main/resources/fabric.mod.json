@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "stattrack",
+  "version": "5.3+26.3",
+  "name": "StatTrack",
+  "description": "Adds StatTrack inspired by Monumenta MMO to Minecraft",
+  "authors": [
+    "arco23"
+  ],
+  "contact": {},
+  "license": "MIT License",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.arco.stattrack.ItemLore"
+    ],
+    "client": [
+      "com.arco.stattrack.ItemLoreClient"
+    ],
+    "server": [],
+    "fabric-datagen": [],
+    "fabric-gametest": [],
+    "preLaunch": []
+  },
+  "mixins": [
+    "stattrack.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.166.2"
+  },
+  "suggests": {}
+}

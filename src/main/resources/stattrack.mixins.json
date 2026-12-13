@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "package": "com.arco.stattrack.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "BlockBreakMixin",
+    "EntityDeathMixin",
+    "ArmorDamageMixin",
+    "BowFiredMixin",
+    "CrossbowFiredMixin",
+    "ElytraFlightMixin",
+    "LogsStrippedMixin",
+    "PlayerDeathMixin",
+    "WalkingStatsMixin",
+    "ShieldStatsMixin",
+    "FishingTreasureMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
